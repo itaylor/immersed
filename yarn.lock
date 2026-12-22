@@ -3590,9 +3590,9 @@ __metadata:
   linkType: hard
 
 "immer@npm:^11.0.0":
-  version: 11.2.16
-  resolution: "immer@npm:11.2.16"
-  checksum: 10/cc88ecaffb6642362dcfd7dc78c701d22d44507673670efdf2db60ba2071d7a1bab3e1f3d5ce72d34259097eb32e7237a689434c4a8c445955c41acc5fd7ca2c
+  version: 11.2.26
+  resolution: "immer@npm:11.2.26"
+  checksum: 10/7f2d2824e3544cc65dbfe7e4c902b6b28ecbb085daaecc7b186a0d5d0f7101a8c8c134a2461b2e936461a110643c80eb50482f65ca01eb7093caa8bdd1393e8c
   languageName: node
   linkType: hard
 
