@@ -6151,8 +6151,8 @@ __metadata:
   linkType: hard
 
 "start-server-and-test@npm:^3.0.0":
-  version: 3.0.13
-  resolution: "start-server-and-test@npm:3.0.13"
+  version: 3.0.14
+  resolution: "start-server-and-test@npm:3.0.14"
   dependencies:
     arg: "npm:5.0.2"
     check-more-types: "npm:2.24.0"
@@ -6165,7 +6165,7 @@ __metadata:
     server-test: src/bin/start.js
     start-server-and-test: src/bin/start.js
     start-test: src/bin/start.js
-  checksum: 10/5c6e1fca90bbfbc665ccb5228469ce9242eeea3067a14425554ecd79815df9f59b3805d83d3d8783ea0a61ac2cda1d1ebb7a585dc7f35e57bdbadd6f2de35bd3
+  checksum: 10/661860d49ba78f8f9dc8f59e7e2a304f1967463b82c13d0a323f854a2b74963e224f309e5983c9465d7b972b6f088bb8d783e70a94c5eb7ef106e7ff77c02590
   languageName: node
   linkType: hard
 
